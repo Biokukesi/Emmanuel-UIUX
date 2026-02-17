@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel — CivicPortal Zambia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="brand">CivicPortal <span>/ Ndola City Council</span></div>
+  <div class="nav-links">
+    <a href="citizen-dashboard.html" class="nav-link">My Dashboard</a>
+    <a href="admin-panel.html"       class="nav-link">Admin Panel</a>
+    <a href="apply.html"             class="nav-link">Apply for Service</a>
+    <a href="services.html"          class="nav-link">Service Catalogue</a>
+    <a href="notifications.html"     class="nav-link">Notifications</a>
+  </div>
+  <span class="nav-badge-pill">Wireframe</span>
+</nav>
+
+<div class="page-wrapper">
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="user-avatar officer">TB</div>
+      <div class="user-name">Tabitha Banda</div>
+      <div class="user-role">Council Officer</div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Overview</div>
+      <a href="#" class="nav-item">
+        Dashboard
+      </a>
+      <a href="admin-panel.html" class="nav-item active" data-page="admin-panel.html">
+        Applications <span class="nav-count">14</span>
+      </a>
+      <a href="#" class="nav-item">
+        Permits &amp; Certs
+      </a>
+      <a href="#" class="nav-item">
+        Payments
+      </a>
+      <a href="#" class="nav-item">
+        Reports
+      </a>
+
+      <div class="nav-section-label">Management</div>
+      <a href="#" class="nav-item">
+        Citizens
+      </a>
+      <a href="#" class="nav-item">
+        Service Types
+      </a>
+      <a href="#" class="nav-item">
+        Staff
+      </a>
+
+      <div class="nav-section-label">System</div>
+      <a href="#" class="nav-item">
+        Audit Logs
+      </a>
+      <a href="#" class="nav-item">
+        Settings
+      </a>
+    </nav>
+  </aside>
+
+  <div class="main-content">
+
+    <div class="topbar">
+      <div class="topbar-title">Application Review</div>
+      <div class="topbar-actions">
+        <input class="search-bar" type="text" placeholder="Search by name, number…">
+        <span class="icon-btn"></span>
+        <a href="notifications.html" class="icon-btn"><span class="notif-dot"></span></a>
+        <span class="icon-btn" style="background:var(--navy);color:var(--gold-light);border-color:var(--navy);font-family:'Playfair Display',serif;font-weight:600;">TB</span>
+      </div>
+    </div>
+
+    <div style="background:var(--white);border-bottom:1px solid var(--border);padding:14px 32px;">
+      <div class="stats-grid" style="margin-bottom:0;">
+        <div class="stat-card gold" style="padding:16px 20px;">
+          <div class="stat-label">Submitted</div>
+          <div class="stat-value" style="font-size:24px;">14</div>
+          <div class="stat-trend">Awaiting review</div>
+        </div>
+        <div class="stat-card blue" style="padding:16px 20px;">
+          <div class="stat-label">Under Review</div>
+          <div class="stat-value" style="font-size:24px;">6</div>
+          <div class="stat-trend">In progress</div>
+        </div>
+        <div class="stat-card green" style="padding:16px 20px;">
+          <div class="stat-label">Approved Today</div>
+          <div class="stat-value" style="font-size:24px;">5</div>
+          <div class="stat-trend">↑ 3 vs yesterday</div>
+        </div>
+        <div class="stat-card red" style="padding:16px 20px;">
+          <div class="stat-label">Avg. Processing</div>
+          <div class="stat-value" style="font-size:24px;">4.2<span style="font-size:16px;"> days</span></div>
+          <div class="stat-trend">↓ Improving</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-area">
+
+      <div class="two-col" style="align-items:start;">
+
+        <div class="panel">
+          <div class="panel-header">
+            <div class="p-title">Pending Applications</div>
+            <div class="p-subtitle">14 applications awaiting action</div>
+          </div>
+          <div class="filter-bar">
+            <button class="filter-btn active">All <span class="filter-count">14</span></button>
+            <button class="filter-btn">Submitted <span class="filter-count">8</span></button>
+            <button class="filter-btn">Under Review <span class="filter-count">6</span></button>
+            <input type="text" class="search-bar" style="width:140px;padding:5px 10px;font-size:12px;" placeholder="Filter…">
+          </div>
+          <div class="panel-body">
+
+            <div class="app-list-item active">
+              <div style="flex:1;">
+                <div class="app-list-num">PER2026000012</div>
+                <div class="app-list-title">Building Permit — Extension</div>
+                <div class="app-list-meta"><span>Emmanuel Kapulume</span><span>·</span><span>12 Feb 2026</span></div>
+              </div>
+              <span class="badge review" style="align-self:flex-start;margin-top:4px;">Under Review</span>
+            </div>
+
+            <div class="app-list-item">
+              <div style="flex:1;">
+                <div class="app-list-num">REG2026000015</div>
+                <div class="app-list-title">Business Registration</div>
+                <div class="app-list-meta"><span>Fatima Phiri</span><span>·</span><span>13 Feb 2026</span></div>
+              </div>
+              <span class="badge submitted" style="align-self:flex-start;margin-top:4px;">Submitted</span>
+            </div>
+
+            <div class="app-list-item">
+              <div style="flex:1;">
+                <div class="app-list-num">CER2026000016</div>
+                <div class="app-list-title">Good Conduct Certificate</div>
+                <div class="app-list-meta"><span>Thabo Nkosi</span><span>·</span><span>13 Feb 2026</span></div>
+              </div>
+              <span class="badge submitted" style="align-self:flex-start;margin-top:4px;">Submitted</span>
+            </div>
+
+            <div class="app-list-item">
+              <div style="flex:1;">
+                <div class="app-list-num">PER2026000013</div>
+                <div class="app-list-title">Parking Permit — Zone B</div>
+                <div class="app-list-meta"><span>Naledi Tembo</span><span>·</span><span>11 Feb 2026</span></div>
+              </div>
+              <span class="badge review" style="align-self:flex-start;margin-top:4px;">Under Review</span>
+            </div>
+
+            <div class="app-list-item">
+              <div style="flex:1;">
+                <div class="app-list-num">CER2026000014</div>
+                <div class="app-list-title">Marriage Certificate</div>
+                <div class="app-list-meta"><span>Sipho Mutale</span><span>·</span><span>10 Feb 2026</span></div>
+              </div>
+              <span class="badge submitted" style="align-self:flex-start;margin-top:4px;">Submitted</span>
+            </div>
+
+            <div class="app-list-item">
+              <div style="flex:1;">
+                <div class="app-list-num">PER2026000010</div>
+                <div class="app-list-title">Event Permit — Graduation Ceremony</div>
+                <div class="app-list-meta"><span>Ayanda Chanda</span><span>·</span><span>8 Feb 2026</span></div>
+              </div>
+              <span class="badge review" style="align-self:flex-start;margin-top:4px;">Under Review</span>
+            </div>
+
+            <div class="app-list-item">
+              <div style="flex:1;">
+                <div class="app-list-num">REG2026000011</div>
+                <div class="app-list-title">Business Licence Renewal</div>
+                <div class="app-list-meta"><span>Zanele Mwale</span><span>·</span><span>9 Feb 2026</span></div>
+              </div>
+              <span class="badge submitted" style="align-self:flex-start;margin-top:4px;">Submitted</span>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header" style="display:flex;justify-content:space-between;align-items:flex-start;">
+            <div>
+              <div class="p-title">PER2026000012</div>
+              <div class="p-subtitle">Building Permit — Extension · Emmanuel Kapulume</div>
+            </div>
+            <span class="badge review">Under Review</span>
+          </div>
+
+          <div class="tabs">
+            <div class="tab active">Details</div>
+            <div class="tab">Documents (3)</div>
+            <div class="tab">Comments (2)</div>
+            <div class="tab">History</div>
+          </div>
+
+          <div class="panel-body">
+            <div class="detail-info-row"><div class="detail-label">Application No.</div><div class="detail-value">PER2026000012</div></div>
+            <div class="detail-info-row"><div class="detail-label">Service Type</div><div class="detail-value">Building Permit</div></div>
+            <div class="detail-info-row">
+              <div class="detail-label">Applicant</div>
+              <div class="detail-value flex-center gap-8">
+                <span class="avatar-sm">JM</span> Emmanuel Kapulume
+              </div>
+            </div>
+            <div class="detail-info-row"><div class="detail-label">Email</div><div class="detail-value text-gold">Emmanuel.Kapulume@email.zm</div></div>
+            <div class="detail-info-row"><div class="detail-label">Phone</div><div class="detail-value">+260 97 345 6789</div></div>
+            <div class="detail-info-row"><div class="detail-label">Submitted</div><div class="detail-value">12 February 2026 — 09:34 AM</div></div>
+            <div class="detail-info-row">
+              <div class="detail-label">Service Fee</div>
+              <div class="detail-value fw-600">K150.00 <span class="badge paid" style="font-size:10px;">Paid</span></div>
+            </div>
+            <div class="detail-info-row"><div class="detail-label">Est. Completion</div><div class="detail-value">26 February 2026</div></div>
+            <div class="detail-info-row">
+              <div class="detail-label">Description</div>
+              <div class="detail-value" style="font-size:12.5px;color:var(--slate);line-height:1.6;">
+                Extension of existing residential structure at 14 Cairo Road, Kabulonga, Lusaka.
+                Plans include adding one bedroom and extending the kitchen area by 12m².
+                All environmental regulations have been reviewed.
+              </div>
+            </div>
+
+            <div style="padding:16px 24px;">
+              <div style="font-size:12px;font-weight:600;color:var(--navy);margin-bottom:10px;text-transform:uppercase;letter-spacing:0.6px;">Submitted Documents</div>
+              <div class="doc-row">
+                <div class="doc-icon"></div>
+                <div><div class="doc-name">Building_Plans_v2.pdf</div><div class="doc-meta">2.4 MB · Verified</div></div>
+                <button class="btn btn-outline btn-sm">View</button>
+              </div>
+              <div class="doc-row">
+                <div class="doc-icon"></div>
+                <div><div class="doc-name">Title_Deed.pdf</div><div class="doc-meta">890 KB · Verified</div></div>
+                <button class="btn btn-outline btn-sm">View</button>
+              </div>
+              <div class="doc-row">
+                <div class="doc-icon"></div>
+                <div><div class="doc-name">Municipal_Rates_Clearance.pdf</div><div class="doc-meta">340 KB · Verified</div></div>
+                <button class="btn btn-outline btn-sm">View</button>
+              </div>
+            </div>
+          </div>
+
+          <div style="padding:16px 24px;border-top:1px solid var(--border);">
+            <div class="review-label">Review Notes</div>
+            <textarea class="review-textarea" placeholder="Add internal review notes or comments to the applicant…">Building plans reviewed. All documentation in order. Property zoned for residential expansion. Recommend approval with standard conditions applied.</textarea>
+            <div class="review-btns">
+              <button class="btn btn-outline btn-sm">Request Info</button>
+              <button class="btn btn-danger btn-sm">Reject</button>
+              <button class="btn btn-success btn-sm" style="margin-left:auto;">Approve Application</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="two-col">
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Applications This Month</div>
+            <span class="chip">Feb 2026</span>
+          </div>
+          <div class="chart-area">
+            <div class="bar" style="height:60%;background:var(--navy-light);"><div class="bar-val">18</div><div class="bar-label">Oct</div></div>
+            <div class="bar" style="height:75%;background:var(--navy-light);"><div class="bar-val">23</div><div class="bar-label">Nov</div></div>
+            <div class="bar" style="height:55%;background:var(--navy-light);"><div class="bar-val">17</div><div class="bar-label">Dec</div></div>
+            <div class="bar" style="height:90%;background:var(--navy-light);"><div class="bar-val">28</div><div class="bar-label">Jan</div></div>
+            <div class="bar" style="height:70%;background:var(--gold);"><div class="bar-val">21</div><div class="bar-label">Feb</div></div>
+          </div>
+          <div class="chart-bottom-spacer"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Applications by Service Type</div>
+            <span class="chip">All Time</span>
+          </div>
+          <div class="donut-area">
+            <svg width="100" height="100" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="40" fill="none" stroke="#edf1f7" stroke-width="18"/>
+              <circle cx="50" cy="50" r="40" fill="none" stroke="var(--navy)"   stroke-width="18" stroke-dasharray="75 176"  stroke-dashoffset="0"    transform="rotate(-90 50 50)"/>
+              <circle cx="50" cy="50" r="40" fill="none" stroke="var(--gold)"   stroke-width="18" stroke-dasharray="50 201"  stroke-dashoffset="-75"  transform="rotate(-90 50 50)"/>
+              <circle cx="50" cy="50" r="40" fill="none" stroke="var(--success)"stroke-width="18" stroke-dasharray="40 211"  stroke-dashoffset="-125" transform="rotate(-90 50 50)"/>
+              <circle cx="50" cy="50" r="40" fill="none" stroke="var(--info)"   stroke-width="18" stroke-dasharray="30 221"  stroke-dashoffset="-165" transform="rotate(-90 50 50)"/>
+              <text x="50" y="54" text-anchor="middle" font-size="12" fill="var(--navy)" font-family="DM Sans" font-weight="600">187</text>
+            </svg>
+            <div class="donut-legend">
+              <div class="legend-item"><div class="legend-dot" style="background:var(--navy);"></div>Permits<div class="legend-val">75</div></div>
+              <div class="legend-item"><div class="legend-dot" style="background:var(--gold);"></div>Certificates<div class="legend-val">50</div></div>
+              <div class="legend-item"><div class="legend-dot" style="background:var(--success);"></div>Registrations<div class="legend-val">40</div></div>
+              <div class="legend-item"><div class="legend-dot" style="background:var(--info);"></div>Licences<div class="legend-val">22</div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+</div>
+
+<script src="nav.js"></script>
+</body>
+</html>

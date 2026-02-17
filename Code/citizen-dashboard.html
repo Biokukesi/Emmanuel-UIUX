@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Citizen Dashboard — CivicPortal Zambia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="brand">CivicPortal <span>/ Ndola City Council</span></div>
+  <div class="nav-links">
+    <a href="citizen-dashboard.html" class="nav-link">My Dashboard</a>
+    <a href="admin-panel.html"       class="nav-link">Admin Panel</a>
+    <a href="apply.html"             class="nav-link">Apply for Service</a>
+    <a href="services.html"          class="nav-link">Service Catalogue</a>
+    <a href="notifications.html"     class="nav-link">Notifications</a>
+  </div>
+  <span class="nav-badge-pill">Wireframe</span>
+</nav>
+
+<div class="page-wrapper">
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="user-avatar">EK</div>
+      <div class="user-name">Emmanuel Kampulume</div>
+      <div class="user-role">Citizen</div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Main</div>
+      <a href="citizen-dashboard.html" class="nav-item active" data-page="citizen-dashboard.html">
+        Dashboard
+      </a>
+      <a href="#" class="nav-item">
+        My Applications <span class="nav-count">4</span>
+      </a>
+      <a href="#" class="nav-item">
+        My Documents
+      </a>
+      <a href="#" class="nav-item">
+        Payments
+      </a>
+
+      <div class="nav-section-label">Services</div>
+      <a href="services.html" class="nav-item" data-page="services.html">
+        Browse Services
+      </a>
+      <a href="apply.html" class="nav-item" data-page="apply.html">
+        New Application
+      </a>
+
+      <div class="nav-section-label">Account</div>
+      <a href="#" class="nav-item">
+        My Profile
+      </a>
+      <a href="notifications.html" class="nav-item" data-page="notifications.html">
+        Notifications <span class="nav-count blue">3</span>
+      </a>
+      <a href="#" class="nav-item">
+        Settings
+      </a>
+      <a href="#" class="nav-item">
+        Sign Out
+      </a>
+    </nav>
+  </aside>
+
+  <div class="main-content">
+
+    <div class="topbar">
+      <div class="topbar-title">Welcome back, Em</div>
+      <div class="topbar-actions">
+        <input class="search-bar" type="text" placeholder="Search applications…">
+        <a href="notifications.html" class="icon-btn"><span class="notif-dot"></span></a>
+        <span class="icon-btn"></span>
+        <a href="apply.html" class="btn btn-gold btn-sm">New Application</a>
+      </div>
+    </div>
+
+    <div class="content-area">
+
+      <div class="stats-grid">
+        <div class="stat-card gold">
+          <div class="stat-icon"></div>
+          <div class="stat-label">Total Applications</div>
+          <div class="stat-value">7</div>
+          <div class="stat-trend">↑ 2 this month</div>
+        </div>
+        <div class="stat-card blue">
+          <div class="stat-icon"></div>
+          <div class="stat-label">Under Review</div>
+          <div class="stat-value">3</div>
+          <div class="stat-trend">Avg. 5 days processing</div>
+        </div>
+        <div class="stat-card green">
+          <div class="stat-icon"></div>
+          <div class="stat-label">Approved</div>
+          <div class="stat-value">3</div>
+          <div class="stat-trend">↑ 100% success rate</div>
+        </div>
+        <div class="stat-card red">
+          <div class="stat-icon"></div>
+          <div class="stat-label">Pending Payment</div>
+          <div class="stat-value">1</div>
+          <div class="stat-trend down">K150.00 due</div>
+        </div>
+      </div>
+
+      <div class="two-col">
+
+        <div>
+          <div class="section-header">
+            <div>
+              <div class="section-title">Recent Applications</div>
+              <div class="section-sub">Your latest 4 submissions</div>
+            </div>
+            <button class="btn btn-outline btn-sm">View All</button>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:12px;">
+
+            <div class="app-card">
+              <div class="app-card-accent gold"></div>
+              <div class="app-card-num">PER2026000012</div>
+              <div class="app-card-title">Building Permit — Extension</div>
+              <div class="app-card-meta">
+                <span>Permit</span><span>·</span><span>Submitted 12 Feb 2026</span>
+              </div>
+              <div class="app-card-footer">
+                <span class="badge review">Under Review</span>
+                <div style="text-align:right;">
+                  <div style="font-size:11px;color:var(--slate-light);">Processing</div>
+                  <div class="progress-bar" style="width:120px;">
+                    <div class="progress-fill" style="width:55%;background:var(--warning);"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="app-card">
+              <div class="app-card-accent navy"></div>
+              <div class="app-card-num">CER2026000008</div>
+              <div class="app-card-title">Residence Certificate</div>
+              <div class="app-card-meta">
+                <span>Certificate</span><span>·</span><span>Submitted 5 Feb 2026</span>
+              </div>
+              <div class="app-card-footer">
+                <span class="badge approved">Approved</span>
+                <button class="btn btn-primary btn-sm">Download</button>
+              </div>
+            </div>
+
+            <div class="app-card">
+              <div class="app-card-num">REG2026000003</div>
+              <div class="app-card-title">Business Registration</div>
+              <div class="app-card-meta">
+                <span>Registration</span><span>·</span><span>Submitted 28 Jan 2026</span>
+              </div>
+              <div class="app-card-footer">
+                <span class="badge pending">Pending Payment</span>
+                <button class="btn btn-gold btn-sm">Pay K75.00</button>
+              </div>
+            </div>
+
+            <div class="app-card">
+              <div class="app-card-num">PER2025000041</div>
+              <div class="app-card-title">Event Permit — Community Gathering</div>
+              <div class="app-card-meta">
+                <span>Permit</span><span>·</span><span>Submitted 10 Dec 2025</span>
+              </div>
+              <div class="app-card-footer">
+                <span class="badge approved">Approved</span>
+                <button class="btn btn-outline btn-sm">View Details</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div>
+            <div class="section-header">
+              <div>
+                <div class="section-title">Recent Activity</div>
+                <div class="section-sub">Status updates and notifications</div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-body">
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <div class="timeline-dot blue"></div>
+                    <div class="timeline-content">
+                      <div class="timeline-title">PER2026000012 moved to Under Review</div>
+                      <div class="timeline-desc">Assigned to Officer Sarah Banda</div>
+                    </div>
+                    <div class="timeline-time">2h ago</div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-dot green"></div>
+                    <div class="timeline-content">
+                      <div class="timeline-title">CER2026000008 Approved</div>
+                      <div class="timeline-desc">Residence Certificate ready to download</div>
+                    </div>
+                    <div class="timeline-time">Yesterday</div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-dot gold"></div>
+                    <div class="timeline-content">
+                      <div class="timeline-title">Payment Required — REG2026000003</div>
+                      <div class="timeline-desc">K75.00 due to complete submission</div>
+                    </div>
+                    <div class="timeline-time">3 days ago</div>
+                  </div>
+                  <div class="timeline-item">
+                    <div class="timeline-dot green"></div>
+                    <div class="timeline-content">
+                      <div class="timeline-title">Application PER2026000012 Submitted</div>
+                      <div class="timeline-desc">All documents verified successfully</div>
+                    </div>
+                    <div class="timeline-time">5 days ago</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="section-header">
+              <div class="section-title">Downloaded Documents</div>
+            </div>
+            <div class="card">
+              <div class="card-body" style="padding:8px 20px;">
+                <div class="doc-row">
+                  <div class="doc-icon"></div>
+                  <div>
+                    <div class="doc-name">Residence_Certificate_Feb2026.pdf</div>
+                    <div class="doc-meta">Issued 7 Feb 2026 · 245 KB</div>
+                  </div>
+                  <div class="doc-status"><button class="btn btn-outline btn-sm">Download</button></div>
+                </div>
+                <div class="doc-row">
+                  <div class="doc-icon"></div>
+                  <div>
+                    <div class="doc-name">Event_Permit_Dec2025.pdf</div>
+                    <div class="doc-meta">Issued 15 Dec 2025 · 189 KB</div>
+                  </div>
+                  <div class="doc-status"><button class="btn btn-outline btn-sm">Download</button></div>
+                </div>
+                <div class="doc-row">
+                  <div class="doc-icon"></div>
+                  <div>
+                    <div class="doc-name">Tax_Clearance_2025.pdf</div>
+                    <div class="doc-meta">Issued 3 Nov 2025 · 312 KB</div>
+                  </div>
+                  <div class="doc-status"><button class="btn btn-outline btn-sm">Download</button></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+</div>
+
+<script src="nav.js"></script>
+</body>
+</html>

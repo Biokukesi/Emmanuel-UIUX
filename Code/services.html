@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Catalogue — CivicPortal Zambia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="brand">CivicPortal <span>/ Ndola City Council</span></div>
+  <div class="nav-links">
+    <a href="citizen-dashboard.html" class="nav-link">My Dashboard</a>
+    <a href="admin-panel.html"       class="nav-link">Admin Panel</a>
+    <a href="apply.html"             class="nav-link">Apply for Service</a>
+    <a href="services.html"          class="nav-link">Service Catalogue</a>
+    <a href="notifications.html"     class="nav-link">Notifications</a>
+  </div>
+  <span class="nav-badge-pill">Wireframe</span>
+</nav>
+
+<div class="page-wrapper">
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="user-avatar">JM</div>
+      <div class="user-name">James Mwanza</div>
+      <div class="user-role">Citizen</div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Main</div>
+      <a href="citizen-dashboard.html" class="nav-item" data-page="citizen-dashboard.html">
+        Dashboard
+      </a>
+      <a href="#" class="nav-item">
+        My Applications
+      </a>
+      <a href="services.html" class="nav-item active" data-page="services.html">
+        Browse Services
+      </a>
+      <a href="apply.html" class="nav-item" data-page="apply.html">
+        New Application
+      </a>
+      <a href="#" class="nav-item">
+        My Documents
+      </a>
+      <a href="#" class="nav-item">
+        Payments
+      </a>
+    </nav>
+  </aside>
+
+  <div class="main-content">
+
+    <div class="topbar">
+      <div class="topbar-title">Browse Council Services</div>
+      <div class="topbar-actions">
+        <input class="search-bar" type="text" placeholder="Search services…">
+      </div>
+    </div>
+
+    <div class="content-area">
+
+      <div style="text-align:center;padding:28px 32px;background:var(--white);border-radius:var(--radius-lg);border:1px solid var(--border);box-shadow:var(--shadow-sm);margin-bottom:28px;">
+        <div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--navy);margin-bottom:8px;">
+          What service do you need today?
+        </div>
+        <div style="color:var(--slate-light);font-size:13.5px;margin-bottom:20px;">
+          Select a category or search for a specific service below
+        </div>
+        <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
+          <button class="filter-btn active">All Services</button>
+          <button class="filter-btn">Permits</button>
+          <button class="filter-btn">Certificates</button>
+          <button class="filter-btn">Registrations</button>
+          <button class="filter-btn">Licences</button>
+        </div>
+      </div>
+
+      <div class="mb-24">
+        <div class="section-header">
+          <div>
+            <div class="section-title">Permits</div>
+            <div class="section-sub">Construction, events, and land use permits</div>
+          </div>
+        </div>
+        <div class="service-grid">
+
+          <div class="service-tile">
+            <div class="service-tile-title">Building Permit</div>
+            <div class="service-tile-desc">For new construction, extensions, and structural alterations to properties.</div>
+            <div class="service-tile-footer">
+              <div>
+                <div class="service-fee">K 150.00</div>
+                <div class="service-days">14 working days</div>
+              </div>
+              <a href="apply.html" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+          </div>
+
+          <div class="service-tile">
+            <div class="service-tile-title">Event Permit</div>
+            <div class="service-tile-desc">Required for public gatherings, concerts, markets, and community events.</div>
+            <div class="service-tile-footer">
+              <div>
+                <div class="service-fee">K 100.00</div>
+                <div class="service-days">10 working days</div>
+              </div>
+              <a href="apply.html" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+          </div>
+
+          <div class="service-tile">
+            <div class="service-tile-title">Parking Permit</div>
+            <div class="service-tile-desc">Residential or commercial dedicated parking bay permits within the municipality.</div>
+            <div class="service-tile-footer">
+              <div>
+                <div class="service-fee">K 50.00</div>
+                <div class="service-days">3 working days</div>
+              </div>
+              <a href="apply.html" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+          </div>
+
+          <div class="service-tile">
+            <div class="service-tile-title">Road Excavation Permit</div>
+            <div class="service-tile-desc">Required for any excavation or construction work affecting public roads or pavements.</div>
+            <div class="service-tile-footer">
+              <div>
+                <div class="service-fee">K 200.00</div>
+                <div class="service-days">7 working days</div>
+              </div>
+              <a href="apply.html" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="mb-24">
+        <div class="section-header">
+          <div>
+            <div class="section-title">Certificates</div>
+            <div class="section-sub">Official council-issued certificates and verifications</div>
+          </div>
+        </div>
+        <div class="service-grid">
+
+          <div class="service-tile">
+            <div class="service-tile-title">Residence Certificate</div>
+            <div class="service-tile-desc">Official proof of address and residence within the municipality.</div>
+            <div class="service-tile-footer">
+              <div>
+                <div class="service-fee">K 15.00</div>
+                <div class="service-days">3 working days</div>
+              </div>
+              <a href="apply.html" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+          </div>
+
+          <div class="service-tile">
+            <div class="service-tile-title">Good Conduct Certificate</div>
+            <div class="service-tile-desc">Character reference certificate issued by the council for employment or travel purposes.</div>
+            <div class="service-tile-footer">
+              <div>
+                <div class="service-fee">K 30.00</div>
+                <div class="service-days">5 working days</div>
+              </div>
+              <a href="apply.html" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+          </div>
+
+          <div class="service-tile">
+            <div class="service-tile-title">Tax Clearance Certificate</div>
+            <div class="service-tile-desc">Confirms municipal rates and taxes are fully up to date for your property.</div>
+            <div class="service-tile-footer">
+              <div>
+                <div class="service-fee">K 40.00</div>
+                <div class="service-days">7 working days</div>
+              </div>
+              <a href="apply.html" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+          </div>
+
+          <div class="service-tile">
+            <div class="service-tile-title">Marriage Certificate</div>
+            <div class="service-tile-desc">Official marriage certificate issued and registered with the local council.</div>
+            <div class="service-tile-footer">
+              <div>
+                <div class="service-fee">K 30.00</div>
+                <div class="service-days">5 working days</div>
+              </div>
+              <a href="apply.html" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="mb-24">
+        <div class="section-header">
+          <div>
+            <div class="section-title">Registrations &amp; Licences</div>
+            <div class="section-sub">Business and community registrations</div>
+          </div>
+        </div>
+        <div class="service-grid">
+
+          <div class="service-tile">
+            <div class="service-tile-title">Business Registration</div>
+            <div class="service-tile-desc">Register a new business entity with the Lusaka City Council.</div>
+            <div class="service-tile-footer">
+              <div>
+                <div class="service-fee">K 75.00</div>
+                <div class="service-days">7 working days</div>
+              </div>
+              <a href="apply.html" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+          </div>
+
+          <div class="service-tile">
+            <div class="service-tile-title">Business Licence</div>
+            <div class="service-tile-desc">Operating licence required for regulated businesses within the municipality.</div>
+            <div class="service-tile-footer">
+              <div>
+                <div class="service-fee">K 200.00</div>
+                <div class="service-days">21 working days</div>
+              </div>
+              <a href="apply.html" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+          </div>
+
+          <div class="service-tile">
+            <div class="service-tile-title">Hawker / Vendor Permit</div>
+            <div class="service-tile-desc">Street trading and informal vending permit within designated council areas.</div>
+            <div class="service-tile-footer">
+              <div>
+                <div class="service-fee">K 35.00</div>
+                <div class="service-days">5 working days</div>
+              </div>
+              <a href="apply.html" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+</div>
+
+<script src="nav.js"></script>
+</body>
+</html>

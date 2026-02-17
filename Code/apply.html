@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply for Service — CivicPortal Zambia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="brand">CivicPortal <span>/ Ndola City Council</span></div>
+  <div class="nav-links">
+    <a href="citizen-dashboard.html" class="nav-link">My Dashboard</a>
+    <a href="admin-panel.html"       class="nav-link">Admin Panel</a>
+    <a href="apply.html"             class="nav-link">Apply for Service</a>
+    <a href="services.html"          class="nav-link">Service Catalogue</a>
+    <a href="notifications.html"     class="nav-link">Notifications</a>
+  </div>
+  <span class="nav-badge-pill">Wireframe</span>
+</nav>
+
+<div class="page-wrapper">
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="user-avatar">EK</div>
+      <div class="user-name">Emmanuel Kampulume</div>
+      <div class="user-role">Citizen</div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Main</div>
+      <a href="citizen-dashboard.html" class="nav-item" data-page="citizen-dashboard.html">
+        Dashboard
+      </a>
+      <a href="#" class="nav-item">
+        My Applications
+      </a>
+      <a href="apply.html" class="nav-item active" data-page="apply.html">
+        New Application
+      </a>
+      <a href="services.html" class="nav-item" data-page="services.html">
+        Browse Services
+      </a>
+      <a href="#" class="nav-item">
+        My Documents
+      </a>
+      <a href="#" class="nav-item">
+        My Profile
+      </a>
+    </nav>
+  </aside>
+
+  <div class="main-content">
+
+    <div class="topbar">
+      <div class="topbar-title">New Application — Building Permit</div>
+      <div class="topbar-actions">
+        <a href="services.html" class="btn btn-outline btn-sm">Back to Services</a>
+        <button class="btn btn-outline btn-sm">Save Draft</button>
+      </div>
+    </div>
+
+    <div class="stepper">
+      <div class="step completed">
+        <div class="step-circle">1</div>
+        <div style="z-index:1;"><div class="step-label">Service</div></div>
+      </div>
+      <div class="step active">
+        <div class="step-circle">2</div>
+        <div style="z-index:1;"><div class="step-label">Application Details</div></div>
+      </div>
+      <div class="step">
+        <div class="step-circle">3</div>
+        <div style="z-index:1;"><div class="step-label">Documents</div></div>
+      </div>
+      <div class="step">
+        <div class="step-circle">4</div>
+        <div style="z-index:1;"><div class="step-label">Payment</div></div>
+      </div>
+      <div class="step">
+        <div class="step-circle">5</div>
+        <div style="z-index:1;"><div class="step-label">Review &amp; Submit</div></div>
+      </div>
+    </div>
+
+    <div class="content-area">
+      <div style="display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:start;">
+
+        <div>
+
+          <div class="form-section">
+            <div class="form-section-header">
+              <div class="form-section-num">1</div>
+              <div class="form-section-title">Applicant Information</div>
+            </div>
+            <div class="form-section-body">
+              <div class="form-row mb-16">
+                <div class="form-group" style="margin-bottom:0;">
+                  <label class="form-label">First Name <span class="req">*</span></label>
+                  <input class="form-input" type="text" value="Emmanuel" readonly>
+                </div>
+                <div class="form-group" style="margin-bottom:0;">
+                  <label class="form-label">Last Name <span class="req">*</span></label>
+                  <input class="form-input" type="text" value="Kampulume" readonly>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Email Address <span class="req">*</span></label>
+                  <input class="form-input" type="email" value="emmanuel.Kampulume@email.zm" readonly>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Phone Number <span class="req">*</span></label>
+                  <input class="form-input" type="tel" value="+260 96 545 6789">
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">NRC / Passport Number <span class="req">*</span></label>
+                <input class="form-input" type="text" placeholder="e.g. 123456/10/1">
+                <div class="form-hint">Your Zambian National Registration Card (NRC) number or passport number</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-header">
+              <div class="form-section-num">2</div>
+              <div class="form-section-title">Property Details</div>
+            </div>
+            <div class="form-section-body">
+              <div class="form-group">
+                <label class="form-label">Plot / Stand Number <span class="req">*</span></label>
+                <input class="form-input" type="text" placeholder="e.g. Plot 4521">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Street Address <span class="req">*</span></label>
+                <input class="form-input" type="text" placeholder="14 Cairo Road">
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Suburb / Area <span class="req">*</span></label>
+                  <input class="form-input" type="text" placeholder="Kabulonga">
+                </div>
+                <div class="form-group">
+                  <label class="form-label">City <span class="req">*</span></label>
+                  <input class="form-input" type="text" placeholder="Lusaka">
+                </div>
+              </div>
+              <div class="form-row-3">
+                <div class="form-group">
+                  <label class="form-label">Province</label>
+                  <select class="form-input form-select">
+                    <option>Lusaka</option>
+                    <option>Copperbelt</option>
+                    <option>Central</option>
+                    <option>Eastern</option>
+                    <option>Luapula</option>
+                    <option>Muchinga</option>
+                    <option>Northern</option>
+                    <option>North-Western</option>
+                    <option>Southern</option>
+                    <option>Western</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Postal Code</label>
+                  <input class="form-input" type="text" placeholder="10101">
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Zone Type</label>
+                  <select class="form-input form-select">
+                    <option>Residential</option>
+                    <option>Commercial</option>
+                    <option>Mixed Use</option>
+                    <option>Industrial</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-header">
+              <div class="form-section-num">3</div>
+              <div class="form-section-title">Proposed Work Description</div>
+            </div>
+            <div class="form-section-body">
+              <div class="form-group">
+                <label class="form-label">Type of Work <span class="req">*</span></label>
+                <select class="form-input form-select">
+                  <option>New Construction</option>
+                  <option selected>Extension / Addition</option>
+                  <option>Renovation / Alteration</option>
+                  <option>Demolition</option>
+                  <option>Change of Use</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Total Floor Area (m²) <span class="req">*</span></label>
+                  <input class="form-input" type="number" placeholder="e.g. 45">
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Estimated Cost (ZMW) <span class="req">*</span></label>
+                  <input class="form-input" type="number" placeholder="e.g. 85,000">
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Detailed Description <span class="req">*</span></label>
+                <textarea class="form-input form-textarea" placeholder="Describe the proposed construction or alterations in detail…">Extension of existing residential structure. Plans include adding one bedroom and extending the kitchen area by 12m². All adjacent property setbacks have been observed per Lusaka City Council guidelines.</textarea>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Anticipated Start Date</label>
+                  <input class="form-input" type="date" value="2026-03-15">
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Anticipated End Date</label>
+                  <input class="form-input" type="date" value="2026-06-30">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-header">
+              <div class="form-section-num">4</div>
+              <div class="form-section-title">Required Documents</div>
+            </div>
+            <div class="form-section-body">
+
+              <div class="alert-info mb-16">
+                <strong>3 documents required</strong> — Please upload all documents before submitting.
+              </div>
+
+              <div class="doc-row">
+                <div class="doc-icon" style="background:var(--success-light);"></div>
+                <div style="flex:1;">
+                  <div class="doc-name">Approved Building Plans <span style="color:var(--gold);">*</span></div>
+                  <div class="doc-meta">PDF or DWG · Max 10 MB</div>
+                </div>
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <span class="badge approved">Uploaded</span>
+                  <button class="btn btn-outline btn-sm">Replace</button>
+                </div>
+              </div>
+
+              <div class="doc-row">
+                <div class="doc-icon" style="background:var(--success-light);"></div>
+                <div style="flex:1;">
+                  <div class="doc-name">Title Deed / Proof of Ownership <span style="color:var(--gold);">*</span></div>
+                  <div class="doc-meta">PDF · Max 5 MB</div>
+                </div>
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <span class="badge approved">Uploaded</span>
+                  <button class="btn btn-outline btn-sm">Replace</button>
+                </div>
+              </div>
+
+              <div class="doc-row">
+                <div class="doc-icon" style="background:var(--danger-light);"></div>
+                <div style="flex:1;">
+                  <div class="doc-name">Council Rates Clearance Certificate <span style="color:var(--gold);">*</span></div>
+                  <div class="doc-meta">PDF · Max 5 MB · <span style="color:var(--danger);">Not yet uploaded</span></div>
+                </div>
+                <button class="btn btn-gold btn-sm">Upload</button>
+              </div>
+
+              <div class="mt-16">
+                <div class="upload-zone">
+                  <div class="upload-icon"></div>
+                  <div class="upload-text">Drag &amp; drop additional documents</div>
+                  <div class="upload-sub">PDF, JPG, PNG up to 10 MB each</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+            <a href="services.html" class="btn btn-outline">Back</a>
+            <div style="display:flex;gap:10px;">
+              <button class="btn btn-outline">Save Draft</button>
+              <button class="btn btn-gold">Continue to Documents</button>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="summary-sidebar">
+          <div class="summary-box">
+            <div class="summary-box-header">
+              <div class="s-title">Application Summary</div>
+            </div>
+            <div class="summary-box-body">
+              <div>
+                <div class="summary-row-label">Service</div>
+                <div class="summary-row-val">Building Permit</div>
+              </div>
+              <div>
+                <div class="summary-row-label">Category</div>
+                <div style="margin-top:3px;"><span class="badge submitted">Permit</span></div>
+              </div>
+              <div class="divider"></div>
+              <div>
+                <div class="summary-row-label">Processing Time</div>
+                <div class="summary-row-val">14 working days</div>
+              </div>
+              <div>
+                <div class="summary-row-label">Application Fee</div>
+                <div class="summary-fee">K 150.00</div>
+              </div>
+              <div class="divider"></div>
+              <div>
+                <div style="font-size:11px;font-weight:600;color:var(--navy);margin-bottom:8px;">Progress</div>
+                <div style="display:flex;flex-direction:column;gap:6px;">
+                  <div style="display:flex;align-items:center;gap:8px;font-size:12px;color:var(--success);">Service Selected</div>
+                  <div style="display:flex;align-items:center;gap:8px;font-size:12px;color:var(--navy);">Application Details</div>
+                  <div style="display:flex;align-items:center;gap:8px;font-size:12px;color:var(--slate-light);">Documents (1/3)</div>
+                  <div style="display:flex;align-items:center;gap:8px;font-size:12px;color:var(--slate-light);">Payment</div>
+                  <div style="display:flex;align-items:center;gap:8px;font-size:12px;color:var(--slate-light);">Review &amp; Submit</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="border-left:4px solid var(--info);">
+            <div class="card-body" style="padding:14px 16px;">
+              <div style="font-size:12px;font-weight:600;color:var(--info);margin-bottom:6px;">Need Help?</div>
+              <div style="font-size:11.5px;color:var(--slate);line-height:1.5;">
+                For assistance, contact the Permits Office at <strong>0211 123 456</strong> or visit us Mon–Fri 08:00–17:00.
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<script src="nav.js"></script>
+</body>
+</html>

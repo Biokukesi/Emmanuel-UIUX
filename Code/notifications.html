@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifications — CivicPortal Zambia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="brand">CivicPortal <span>/ Ndola City Council</span></div>
+  <div class="nav-links">
+    <a href="citizen-dashboard.html" class="nav-link">My Dashboard</a>
+    <a href="admin-panel.html"       class="nav-link">Admin Panel</a>
+    <a href="apply.html"             class="nav-link">Apply for Service</a>
+    <a href="services.html"          class="nav-link">Service Catalogue</a>
+    <a href="notifications.html"     class="nav-link">Notifications</a>
+  </div>
+  <span class="nav-badge-pill">Wireframe</span>
+</nav>
+
+<div class="page-wrapper">
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="user-avatar">Em</div>
+      <div class="user-name">Emmanuel Kapulume</div>
+      <div class="user-role">Citizen</div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Main</div>
+      <a href="citizen-dashboard.html" class="nav-item" data-page="citizen-dashboard.html">
+        Dashboard
+      </a>
+      <a href="#" class="nav-item">
+        My Applications
+      </a>
+      <a href="notifications.html" class="nav-item active" data-page="notifications.html">
+        Notifications <span class="nav-count blue">3</span>
+      </a>
+      <a href="#" class="nav-item">
+        My Documents
+      </a>
+      <a href="#" class="nav-item">
+        Payments
+      </a>
+      <a href="services.html" class="nav-item" data-page="services.html">
+        Browse Services
+      </a>
+    </nav>
+  </aside>
+
+  <div class="main-content">
+
+    <div class="topbar">
+      <div class="topbar-title">Notifications</div>
+      <div class="topbar-actions">
+        <button class="btn btn-outline btn-sm">Mark All Read</button>
+        <button class="btn btn-outline btn-sm">Preferences</button>
+      </div>
+    </div>
+
+    <div class="content-area">
+      <div style="display:grid;grid-template-columns:1fr 300px;gap:24px;align-items:start;">
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">All Notifications</div>
+            <span class="badge submitted" style="font-size:11px;">3 Unread</span>
+          </div>
+
+          <div class="filter-bar">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Unread <span class="filter-count">3</span></button>
+            <button class="filter-btn">Applications</button>
+            <button class="filter-btn">Payments</button>
+            <button class="filter-btn">Alerts</button>
+          </div>
+
+          <div class="notif-item unread">
+            <div class="notif-icon-wrap" style="background:var(--info-light);"></div>
+            <div style="flex:1;">
+              <div class="notif-title">Application Status Updated</div>
+              <div class="notif-desc">PER2026000012 — Building Permit has been assigned to Officer Sarah Banda for review.</div>
+              <div class="notif-time">2 hours ago · In-App</div>
+            </div>
+            <div class="unread-dot" style="background:var(--info);"></div>
+          </div>
+
+          <div class="notif-item unread">
+            <div class="notif-icon-wrap" style="background:var(--warning-light);"></div>
+            <div style="flex:1;">
+              <div class="notif-title">Payment Required</div>
+              <div class="notif-desc">REG2026000003 — Business Registration requires a payment of K75.00 to proceed with your application.</div>
+              <div class="notif-time">3 days ago · Email + In-App</div>
+            </div>
+            <div class="unread-dot" style="background:var(--gold);"></div>
+          </div>
+
+          <div class="notif-item unread">
+            <div class="notif-icon-wrap" style="background:var(--success-light);"></div>
+            <div style="flex:1;">
+              <div class="notif-title">Application Approved</div>
+              <div class="notif-desc">CER2026000008 — Your Residence Certificate has been approved. Download your document from your dashboard.</div>
+              <div class="notif-time">4 days ago · Email + SMS</div>
+            </div>
+            <div class="unread-dot" style="background:var(--success);"></div>
+          </div>
+
+          <div class="notif-item">
+            <div class="notif-icon-wrap" style="background:var(--cream);"></div>
+            <div style="flex:1;">
+              <div class="notif-title">Application Submitted</div>
+              <div class="notif-desc">PER2026000012 — Your Building Permit application was successfully submitted. Reference: PER2026000012.</div>
+              <div class="notif-time">5 days ago · Email</div>
+            </div>
+          </div>
+
+          <div class="notif-item">
+            <div class="notif-icon-wrap" style="background:var(--cream);"></div>
+            <div style="flex:1;">
+              <div class="notif-title">Application Submitted</div>
+              <div class="notif-desc">REG2026000003 — Your Business Registration application was received. Reference: REG2026000003.</div>
+              <div class="notif-time">28 Jan 2026 · Email</div>
+            </div>
+          </div>
+
+          <div class="notif-item">
+            <div class="notif-icon-wrap" style="background:var(--success-light);"></div>
+            <div style="flex:1;">
+              <div class="notif-title">Event Permit Approved</div>
+              <div class="notif-desc">PER2025000041 — Your Event Permit for Community Gathering has been approved and is ready for download.</div>
+              <div class="notif-time">15 Dec 2025 · Email + SMS</div>
+            </div>
+          </div>
+
+          <div class="notif-item">
+            <div class="notif-icon-wrap" style="background:var(--info-light);"></div>
+            <div style="flex:1;">
+              <div class="notif-title">Document Verification Complete</div>
+              <div class="notif-desc">All 3 documents submitted for PER2026000012 have been verified successfully by our team.</div>
+              <div class="notif-time">5 days ago · In-App</div>
+            </div>
+          </div>
+
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="card">
+            <div class="card-header" style="background:var(--navy);">
+              <div class="card-title" style="color:var(--gold-light);">Notification Preferences</div>
+            </div>
+            <div class="card-body" style="padding:16px 20px;">
+
+              <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.8px;color:var(--slate-light);margin-bottom:12px;">Channels</div>
+              <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:16px;">
+                <label style="display:flex;align-items:center;gap:10px;cursor:pointer;font-size:13px;color:var(--navy);">
+                  <input type="checkbox" checked style="accent-color:var(--gold);width:14px;height:14px;"> Email Notifications
+                </label>
+                <label style="display:flex;align-items:center;gap:10px;cursor:pointer;font-size:13px;color:var(--navy);">
+                  <input type="checkbox" checked style="accent-color:var(--gold);width:14px;height:14px;"> SMS Alerts
+                </label>
+                <label style="display:flex;align-items:center;gap:10px;cursor:pointer;font-size:13px;color:var(--navy);">
+                  <input type="checkbox" checked style="accent-color:var(--gold);width:14px;height:14px;"> In-App Notifications
+                </label>
+              </div>
+
+              <div class="divider"></div>
+
+              <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.8px;color:var(--slate-light);margin-bottom:12px;margin-top:12px;">Notify me when</div>
+              <div style="display:flex;flex-direction:column;gap:10px;">
+                <label style="display:flex;align-items:center;gap:10px;cursor:pointer;font-size:12.5px;color:var(--navy);">
+                  <input type="checkbox" checked style="accent-color:var(--gold);width:14px;height:14px;"> Application status changes
+                </label>
+                <label style="display:flex;align-items:center;gap:10px;cursor:pointer;font-size:12.5px;color:var(--navy);">
+                  <input type="checkbox" checked style="accent-color:var(--gold);width:14px;height:14px;"> Payment is due
+                </label>
+                <label style="display:flex;align-items:center;gap:10px;cursor:pointer;font-size:12.5px;color:var(--navy);">
+                  <input type="checkbox" checked style="accent-color:var(--gold);width:14px;height:14px;"> Documents required
+                </label>
+                <label style="display:flex;align-items:center;gap:10px;cursor:pointer;font-size:12.5px;color:var(--navy);">
+                  <input type="checkbox" checked style="accent-color:var(--gold);width:14px;height:14px;"> Application approved/rejected
+                </label>
+                <label style="display:flex;align-items:center;gap:10px;cursor:pointer;font-size:12.5px;color:var(--navy);">
+                  <input type="checkbox" style="accent-color:var(--gold);width:14px;height:14px;"> Permit expiry warnings
+                </label>
+              </div>
+
+              <button class="btn btn-primary btn-sm btn-block mt-16">Save Preferences</button>
+            </div>
+          </div>
+
+          <div class="card" style="border-left:4px solid var(--success);">
+            <div class="card-body" style="padding:14px 16px;">
+              <div style="font-size:12px;font-weight:600;color:var(--success);margin-bottom:4px;">You're up to date</div>
+              <div style="font-size:11.5px;color:var(--slate);line-height:1.5;">
+                All critical notifications are enabled. You won't miss any important updates.
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">This Month</div>
+            </div>
+            <div class="card-body" style="padding:16px 20px;">
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div style="display:flex;align-items:center;justify-content:space-between;">
+                  <span style="font-size:12.5px;color:var(--slate);">Total notifications</span>
+                  <span style="font-weight:600;color:var(--navy);">12</span>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;">
+                  <span style="font-size:12.5px;color:var(--slate);">Emails sent</span>
+                  <span style="font-weight:600;color:var(--navy);">8</span>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;">
+                  <span style="font-size:12.5px;color:var(--slate);">SMS alerts</span>
+                  <span style="font-weight:600;color:var(--navy);">3</span>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;">
+                  <span style="font-size:12.5px;color:var(--slate);">In-app only</span>
+                  <span style="font-weight:600;color:var(--navy);">1</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<script src="nav.js"></script>
+</body>
+</html>
